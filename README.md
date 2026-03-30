@@ -1,50 +1,67 @@
-# Welcome to your Expo app 👋
+🎓 EduGuard AI - Ton Assistant d'Étude Intelligent
+EduGuard AI est une application mobile conçue pour aider les étudiants à rester concentrés et à synthétiser leurs cours. Grâce à l'IA, elle transforme vos enregistrements audio et vos documents PDF en résumés structurés et en fiches de révision (Concepts Clés).
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Fonctionnalité Phare : Le Gatekeeper. Un module qui bloque l'accès aux réseaux sociaux tant que l'utilisateur n'a pas répondu correctement à un quiz sur ses derniers cours.
 
-## Get started
+🚀 Fonctionnalités
+🎙️ Enregistrement Live : Capturez vos cours en temps réel.
 
-1. Install dependencies
+📄 Import Multi-sources : Analysez vos fichiers PDF ou enregistrements audio existants.
 
-   ```bash
-   npm install
-   ```
+🧠 Synthèse IA : Génération automatique de résumés et de définitions pour chaque cours.
 
-2. Start the app
+🔒 Mode Focus (Gatekeeper) : Système anti-procrastination par quiz interactif.
 
-   ```bash
-   npx expo start
-   ```
+📊 Suivi de Progression : Statistiques d'apprentissage sur votre profil.
 
-In the output, you'll find options to open the app in a
+🛠 Installation & Lancement
+Pour tester l'application localement, suivez ces étapes :
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1. Prérequis
+Avoir Node.js installé.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Avoir Expo Go installé sur votre téléphone (iOS ou Android).
 
-## Get a fresh project
+2. Installation
+Clonez le dépôt et installez les dépendances :
 
-When you're ready, run:
+Bash
+git clone https://github.com/votre-utilisateur/eduguard-ai.git
+cd eduguard-ai
+npm install
+3. Démarrage
+Lancez le serveur de développement Expo :
 
-```bash
-npm run reset-project
-```
+Bash
+npx expo start
+Sur Mobile : Scannez le QR Code affiché dans le terminal avec l'application Expo Go.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Sur Simulateur : Appuyez sur i pour iOS ou a pour Android.
 
-## Learn more
+📂 Structure du Projet (Expo Router)
+L'architecture utilise le dossier app/ pour le routage automatique :
 
-To learn more about developing your project with Expo, look at the following resources:
+app/login.tsx : Écran d'authentification (Simulation).
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+app/index.tsx : Accueil & Capture (Audio/PDF).
 
-## Join the community
+app/library.tsx : Liste des cours et bouton "+ Nouveau".
 
-Join our community of developers creating universal apps.
+app/course/[id].tsx : Page dynamique affichant le contenu généré par l'IA.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+app/profile.tsx : Profil utilisateur et statistiques.
+
+app/gatekeeper.tsx : Module de verrouillage "Focus".
+
+🔑 Identifiants de Test
+Pour la démo, utilisez n'importe quel email, ou :
+
+Email : test@edu.fr
+
+Mot de passe : 1234
+
+🤝 Contributeurs
+RAHAL Zakaria
+
+📝 Note pour l'équipe
+Pour ajouter une nouvelle page, créez simplement un fichier .tsx dans le dossier /app. La navigation se mettra à jour automatiquement grâce à Expo Router. N'oubliez pas de mettre à jour le _layout.tsx si vous voulez personnaliser l'en-tête (Header).
